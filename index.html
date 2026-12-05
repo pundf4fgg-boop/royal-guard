@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>หน่วยบัญชาการถวายความปลอดภัยรักษาพระองค์</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f7ff;--card:#fff;--tx:#0d2347;--mu:#5a6f8f;--ln:#d3e2f6;--g2:#1f6fe0;--g3:#4cb8ff;--nav:#0a2a6b;--ph:#dbeaff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07142b;--card:#0e2145;--tx:#e8f0ff;--mu:#9bb2d6;--ln:#1d3563;--nav:#061a40;--ph:#14305f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#07142b;--card:#0e2145;--tx:#e8f0ff;--mu:#9bb2d6;--ln:#1d3563;--nav:#061a40;--ph:#14305f;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;font-family:Prompt,"Noto Sans Thai",sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+svg{flex:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;display:flex;align-items:center;gap:10px;padding:10px 16px;background:linear-gradient(90deg,var(--nav),#0f4aa8);color:#fff}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;white-space:nowrap}
+.links{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+.links a{display:flex;align-items:center;gap:6px;color:#e6f0ff;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;white-space:nowrap;transition:.25s}
+.links a:hover{background:rgba(255,255,255,.18)}
+#pg{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--g3),#fff)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:500 14px Prompt,sans-serif;padding:10px 18px;border-radius:12px;color:#fff;background:linear-gradient(135deg,#1f6fe0,#4cb8ff);transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,111,224,.35)}
+.btn.sm{padding:7px 14px;font-size:13px;background:rgba(255,255,255,.18)}
+.btn.gh{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4)}
+.hero{position:relative;text-align:center;color:#fff;padding:96px 20px 110px;background:linear-gradient(165deg,#0a2a6b 0%,#1f6fe0 55%,#4cb8ff 100%);overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12);animation:fl 9s ease-in-out infinite}
+.hero::before{width:380px;height:380px;left:-120px;top:-100px}
+.hero::after{width:300px;height:300px;right:-90px;bottom:-110px;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(24px) scale(1.06)}}
+.hero>*{position:relative;z-index:1}
+.ring{width:104px;height:104px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.5);animation:up .9s both}
+.hero h1{margin:0 auto 12px;font-size:clamp(26px,5.5vw,46px);line-height:1.25;max-width:760px;animation:up .9s .15s both}
+.hero p{margin:0 auto 28px;max-width:560px;opacity:.9;animation:up .9s .3s both}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;animation:up .9s .45s both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.sec{max-width:1100px;margin:0 auto;padding:72px 16px 8px}
+.sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sh h2{margin:0;font-size:clamp(22px,4vw,30px);display:flex;align-items:center;gap:10px}
+.sh h2 span{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:#fff;background:linear-gradient(135deg,#0f4aa8,#4cb8ff)}
+.mu{color:var(--mu);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:18px;overflow:hidden;position:relative;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,111,224,.2)}
+.ph{position:relative;aspect-ratio:3/4;display:grid;place-items:center;color:var(--g2);background:linear-gradient(160deg,var(--ph),#b9dcff55)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tx{padding:14px 16px 18px}
+.t{font-size:13px;font-weight:600;color:var(--g2);margin-bottom:2px}
+.n{font-size:16px;font-weight:500}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.rm,.cam,.ad{display:none}
+.ed .cam{display:flex;position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:2;gap:6px;align-items:center;border:0;border-radius:99px;padding:7px 14px;background:rgba(10,42,107,.85);color:#fff;font:13px Prompt,sans-serif;cursor:pointer}
+.ed .rm{display:grid;place-items:center;position:absolute;top:8px;right:8px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:#d93b4a;color:#fff;cursor:pointer}
+.ed .ad{display:inline-flex}
+.ed [contenteditable]{outline:1.5px dashed var(--g3);outline-offset:3px;border-radius:4px}
+.ad{background:linear-gradient(135deg,#0f4aa8,#1f6fe0)}
+footer{margin-top:80px;padding:28px 16px 40px;text-align:center;color:#e6f0ff;font-size:14px;background:linear-gradient(90deg,var(--nav),#0f4aa8)}
+#ab{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--nav);color:#fff;font-size:13px}
+#ab[hidden],.md[hidden]{display:none}
+.md{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(5,15,40,.6);backdrop-filter:blur(4px)}
+.mc{position:relative;width:100%;max-width:400px;background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--ln);animation:up .35s both}
+.x{position:absolute;top:12px;right:12px;border:0;background:none;color:var(--mu);cursor:pointer}
+.tabs{display:flex;gap:6px;margin-bottom:16px;padding-right:28px}
+.tabs button{flex:1;border:0;padding:9px;border-radius:10px;font:500 14px Prompt,sans-serif;background:var(--ph);color:var(--tx);cursor:pointer}
+.tabs button.on{background:linear-gradient(135deg,#1f6fe0,#4cb8ff);color:#fff}
+.mc input{width:100%;padding:11px 14px;margin:6px 0 14px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:15px Prompt,sans-serif}
+.mc p{margin:0 0 12px}.mc p.mu{margin-bottom:14px;font-size:14px}.ml{font-size:13px;color:var(--mu);margin-top:8px}
+#ts{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:70;opacity:0;pointer-events:none;background:#0a2a6b;color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;transition:.3s}
+#ts.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.brand b{display:none}.hero{padding:72px 16px 90px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+.news{display:grid;gap:14px}.gal .mu,.news .mu{grid-column:1/-1;margin:0}
+.nw{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px 18px 16px 24px;overflow:hidden}
+.nw::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--g3),#0f4aa8)}
+.nw h3{margin:0 0 4px;font-size:17px}.nw time{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--g2);margin-bottom:8px}.nw p{margin:0;white-space:pre-wrap;color:var(--mu)}
+.nf{display:none;margin-bottom:18px;padding:16px;border-radius:16px;border:1px dashed var(--g3);background:var(--card)}.ed .nf{display:block}
+.nf input,.nf textarea,.mc input{width:100%;padding:11px 14px;margin:0 0 10px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:15px Prompt,sans-serif}
+.rl{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.sm{display:flex;align-items:center;gap:10px;padding:14px 18px;font-weight:500;cursor:pointer;list-style:none;color:var(--tx)}.sm::-webkit-details-marker{display:none}.sm svg{color:var(--g2)}
+.sm .cv{margin-left:auto;transition:transform .3s}.rl[open] .cv{transform:rotate(180deg)}
+.rl .bd{padding:0 18px 16px;color:var(--mu);white-space:pre-wrap}
+.tl{position:relative;padding-left:28px}.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--g3),#0f4aa8)}
+.ti{position:relative;margin-bottom:24px}.ti::before{content:"";position:absolute;left:-28px;top:4px;width:19px;height:19px;border-radius:50%;background:var(--card);border:4px solid var(--g2)}.ti .t{font-size:16px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.gi{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--ph)}.gi img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gi:hover img{transform:scale(1.08)}
+.lb{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(3,10,30,.92);padding:16px;cursor:zoom-out}.lb[hidden]{display:none}.lb img{max-width:100%;max-height:100%;border-radius:12px}
+.dc,.dcn{display:inline-flex;align-items:center;color:#fff;text-decoration:none}
+.dc{gap:10px;padding:14px 24px;border-radius:14px;font-weight:500;background:linear-gradient(135deg,#1f6fe0,#4cb8ff);transition:.25s}.dc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,111,224,.35)}
+.dcn{padding:7px;border-radius:50%;background:rgba(255,255,255,.18)}
+.err{color:#d93b4a;font-size:13px;margin:-2px 0 10px;min-height:1px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand"><span data-i="shield" data-s="26"></span><b>ถวายความปลอดภัยรักษาพระองค์</b></div>
+  <div class="links">
+    <a href="#board"><span data-i="users" data-s="16"></span>บอร์ดบริหาร</a>
+    <a href="#uniform"><span data-i="shirt" data-s="16"></span>การแต่งกาย</a>
+    <a href="#news"><span data-i="bell" data-s="16"></span>ข่าวสาร</a>
+    <a href="#rules"><span data-i="book" data-s="16"></span>ระเบียบ</a>
+    <a href="#gallery"><span data-i="image" data-s="16"></span>แกลเลอรี่</a>
+    <a href="#history"><span data-i="clock" data-s="16"></span>ประวัติ</a>
+    <a href="#contact"><span data-i="discord" data-s="16"></span>ติดต่อ</a>
+  </div>
+  <a class="dcn" href="https://discord.gg/KPw3NWaBAA" target="_blank" rel="noopener" aria-label="Discord"><span data-i="discord" data-s="20"></span></a>
+  <button class="btn sm" id="authBtn"></button>
+  <i id="pg"></i>
+</nav>
+
+<header class="hero">
+  <div class="ring"><span data-i="shield" data-s="54"></span></div>
+  <h1>หน่วยบัญชาการถวายความปลอดภัยรักษาพระองค์</h1>
+  <p>ศูนย์รวมข้อมูล ข่าวสาร ระเบียบ และประวัติของหน่วย</p>
+  <div class="cta">
+    <a class="btn gh" href="#board"><span data-i="users" data-s="18"></span>บอร์ดบริหาร</a>
+    <a class="btn gh" href="#uniform"><span data-i="shirt" data-s="18"></span>การแต่งกาย</a>
+    <a class="btn gh" href="#contact"><span data-i="discord" data-s="18"></span>ติดต่อ / สมัคร</a>
+  </div>
+</header>
+
+<section class="sec" id="board">
+  <div class="sh"><h2><span data-i="users" data-s="24"></span>บอร์ดบริหาร</h2></div>
+  <p class="mu">ผู้บริหารระดับสูงของหน่วยบัญชาการ</p>
+  <div class="grid" id="g-board"></div>
+</section>
+
+<section class="sec" id="uniform">
+  <div class="sh"><h2><span data-i="shirt" data-s="24"></span>การแต่งกาย</h2><button class="btn ad" data-add="uniforms"><span data-i="plus" data-s="16"></span>เพิ่มเครื่องแบบ</button></div>
+  <p class="mu">เครื่องแบบและการแต่งกายของหน่วยบัญชาการ</p>
+  <div class="grid" id="g-uniforms"></div>
+</section>
+
+<section class="sec" id="news">
+  <div class="sh"><h2><span data-i="bell" data-s="24"></span>ข่าวสารหน่วย</h2></div>
+  <p class="mu">ประกาศและข่าวสารจากแอดมิน</p>
+  <div class="nf"><input id="nt" maxlength="120" placeholder="หัวข้อข่าว"><textarea id="nb" rows="3" maxlength="2000" placeholder="รายละเอียด"></textarea><button class="btn" id="np"><span data-i="plus" data-s="16"></span>โพสต์ข่าว</button></div>
+  <div class="news" id="g-news"></div>
+</section>
+
+<section class="sec" id="rules">
+  <div class="sh"><h2><span data-i="book" data-s="24"></span>ระเบียบและวินัย</h2><button class="btn ad" data-add="rules"><span data-i="plus" data-s="16"></span>เพิ่มข้อ</button></div>
+  <p class="mu">ข้อกำหนดที่สมาชิกทุกคนต้องปฏิบัติ กดที่หัวข้อเพื่อดูรายละเอียด</p>
+  <div id="g-rules"></div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="sh"><h2><span data-i="image" data-s="24"></span>แกลเลอรี่</h2><button class="btn ad" id="gu"><span data-i="plus" data-s="16"></span>อัปโหลดรูป</button></div>
+  <p class="mu">ภาพกิจกรรมและพิธีการของหน่วย</p>
+  <div class="gal" id="g-gallery"></div>
+</section>
+
+<section class="sec" id="history">
+  <div class="sh"><h2><span data-i="clock" data-s="24"></span>ประวัติหน่วย</h2><button class="btn ad" data-add="history"><span data-i="plus" data-s="16"></span>เพิ่มเหตุการณ์</button></div>
+  <p class="mu">สรุปจากราชกิจจานุเบกษาและสื่อ แอดมินแก้ไขได้</p>
+  <div class="tl" id="g-history"></div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="sh"><h2><span data-i="discord" data-s="24"></span>เปิดรับสมัคร / ติดต่อ</h2></div>
+  <p class="mu">สนใจเข้าร่วมหน่วยหรือต้องการติดต่อ เข้าดิสคอร์ดของหน่วยได้เลย</p>
+  <a class="dc" href="https://discord.gg/KPw3NWaBAA" target="_blank" rel="noopener"><span data-i="discord" data-s="22"></span><span>เข้าร่วมดิสคอร์ดของหน่วย</span></a>
+</section>
+
+<footer><div style="display:flex;justify-content:center;gap:8px;align-items:center"><span data-i="shield" data-s="20"></span>หน่วยบัญชาการถวายความปลอดภัยรักษาพระองค์</div></footer>
+
+<div id="ab" hidden>
+  <span data-i="shield" data-s="18"></span><span>แอดมิน</span>
+  <button class="btn sm" id="edBtn"><span data-i="pencil" data-s="16"></span><span>โหมดแก้ไข</span></button>
+  <button class="btn sm" id="svBtn"><span data-i="check" data-s="16"></span>บันทึก</button>
+</div>
+
+<div class="md" id="md" hidden>
+  <div class="mc">
+    <button class="x" id="mx" aria-label="ปิด"><span data-i="x" data-s="22"></span></button>
+    <div class="tabs"><button data-t="in">เข้าสู่ระบบ</button><button data-t="up">สมัครสมาชิก</button></div>
+    <div id="mb"></div>
+  </div>
+</div>
+<div class="lb" id="lb" hidden><img alt=""></div>
+<div id="ts"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+/* ===== ตั้งค่า: วางค่าจาก Firebase และใส่อีเมลแอดมิน (ดูวิธีในคำแนะนำ) ===== */
+const FB={apiKey:"AIzaSyBEmz1znW31m5K_0OBmeX53geq4EhcHou4",authDomain:"cggg-2231e.firebaseapp.com",projectId:"cggg-2231e",appId:"1:992495838535:web:3d3e839db95bd87ebe1862"};
+const ADMIN_EMAIL="pundf4fgg@gmail.com";
+/* ====================================================================== */
+const IC={
+shield:'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+user:'<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+shirt:'<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>',
+login:'<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/>',
+logout:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+pencil:'<path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1z"/>',
+plus:'<path d="M5 12h14M12 5v14"/>',
+trash:'<path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+camera:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/>',
+check:'<path d="M20 6 9 17l-5-5"/>',
+x:'<path d="M18 6 6 18M6 6l12 12"/>',
+bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+book:'<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+image:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+cal:'<path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/>',
+chev:'<path d="m6 9 6 6 6-6"/>',
+discord:'<path stroke="none" fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>'};
+const ic=(n,s=20)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[n]+'</svg>';
+const $=s=>document.querySelector(s),el=(t,c)=>{const e=document.createElement(t);if(c)e.className=c;return e};
+document.querySelectorAll('[data-i]').forEach(e=>{e.innerHTML=ic(e.dataset.i,+e.dataset.s||20)});
+
+const KEYS=['board','uniforms','rules','history'],PH={board:'user',uniforms:'shirt'};
+const NEWI={uniforms:{t:'ชื่อเครื่องแบบ',n:'รายละเอียด'},rules:{t:'หัวข้อระเบียบ',n:'รายละเอียด'},history:{t:'ปี / ช่วงเวลา',n:'เหตุการณ์'}};
+const S={
+ board:[{t:'ผู้บัญชาการกรม',n:'ยังไม่ระบุชื่อ'},{t:'รองผู้บัญชาการกรม',n:'ยังไม่ระบุชื่อ'},{t:'ผู้ช่วยผู้บัญชาการ',n:'ยังไม่ระบุชื่อ'}],
+ uniforms:['เครื่องแบบปกติ','เครื่องแบบเต็มยศ','เครื่องแบบฝึก','เครื่องแบบพิธีการ'].map(t=>({t,n:'รายละเอียดรอเพิ่มข้อมูล'})),
+ rules:[
+  ['เคารพสายการบังคับบัญชา','ปฏิบัติตามคำสั่งของผู้บังคับบัญชาตามลำดับชั้น และรายงานผ่านสายงานอย่างถูกต้อง'],
+  ['การแต่งกาย','แต่งกายตามเครื่องแบบที่หน่วยกำหนดทุกครั้งที่ปฏิบัติหน้าที่ ให้เรียบร้อยและถูกต้อง'],
+  ['ความตรงต่อเวลา','เข้าร่วมกิจกรรมและภารกิจให้ตรงเวลา หากติดธุระต้องแจ้งผู้บังคับบัญชาล่วงหน้า'],
+  ['การรักษาความลับ','ข้อมูลภายในและภารกิจของหน่วยห้ามเปิดเผยแก่บุคคลภายนอก'],
+  ['วาจาและมารยาท','ใช้ถ้อยคำสุภาพ ให้เกียรติกัน ไม่ก่อความขัดแย้งหรือกลั่นแกล้งผู้อื่น'],
+  ['เกียรติของหน่วย','ประพฤติตนให้เหมาะสมทั้งในและนอกหน้าที่ ไม่กระทำการใดที่ทำให้หน่วยเสื่อมเสีย'],
+  ['ความซื่อสัตย์','ไม่โกหก ไม่ปลอมแปลงข้อมูล และยอมรับผิดเมื่อทำพลาด'],
+  ['การลาและการแจ้ง','ลาหรือขาดกิจกรรมต้องแจ้งล่วงหน้าผ่านช่องทางที่หน่วยกำหนด']].map(([t,n])=>({t,n})),
+ history:[
+  ['พ.ศ. 2557','มีพระราชกฤษฎีกาแบ่งส่วนราชการของหน่วยบัญชาการถวายความปลอดภัยรักษาพระองค์ ในสังกัดกระทรวงกลาโหม ประกาศในราชกิจจานุเบกษาเมื่อวันที่ 5 เมษายน 2557'],
+  ['พ.ศ. 2560','รัฐธรรมนูญ มาตรา 15 และพระราชบัญญัติระเบียบบริหารราชการในพระองค์ พ.ศ. 2560 วางหลักให้มีส่วนราชการในพระองค์ พร้อมกับมีพระราชบัญญัติการถวายความปลอดภัย พ.ศ. 2560'],
+  ['19 กันยายน พ.ศ. 2562','มีพระราชกำหนดโอนอัตรากำลังพลและงบประมาณบางส่วนของกองทัพบก กองทัพไทย และกระทรวงกลาโหม ไปเป็นของหน่วยบัญชาการ ซึ่งเป็นส่วนราชการในพระองค์'],
+  ['ปัจจุบัน','หน่วยบัญชาการเป็นหนึ่งในสามส่วนราชการในพระองค์ ร่วมกับสำนักพระราชวังและสำนักงานองคมนตรี']].map(([t,n])=>({t,n}))
+};
+let fdb=null,au=null,user=null,member=null,admin=false,edit=false,dirty=false,tab='in',ready=false,NEWS=[],GAL=[];
+try{if(FB.apiKey){firebase.initializeApp(FB);au=firebase.auth();fdb=firebase.firestore();ready=true}}catch(e){}
+const okImg=u=>typeof u==='string'&&(/^data:image\/(jpeg|png|webp);base64,/.test(u)||u.startsWith('https://'));
+let tt;const toast=m=>{const t=$('#ts');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)};
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}):null;
+const observe=()=>document.querySelectorAll('.rv:not(.in)').forEach(e=>io?io.observe(e):e.classList.add('in'));
+function shrink(f,max,q){return new Promise((ok,no)=>{const r=new FileReader();r.onerror=no;r.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=el('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',q))};im.src=r.result};r.readAsDataURL(f)})}
+function pick(done,max,q){const f=el('input');f.type='file';f.accept='image/*';f.multiple=max>600;f.onchange=async()=>{try{for(const x of f.files)await done(await shrink(x,max,q))}catch(e){toast('อัปโหลดรูปไม่สำเร็จ')}};f.click()}
+
+function ed(k,i,t,n){if(edit)[[t,'t'],[n,'n']].forEach(([e,f])=>{e.contentEditable='true';e.oninput=()=>{S[k][i][f]=e.textContent;dirty=true}})}
+function rmb(k,i,c){if(k==='board')return;const r=el('button','rm');r.innerHTML=ic('trash',16);r.setAttribute('aria-label','ลบ');r.onclick=()=>{S[k].splice(i,1);dirty=true;render()};c.append(r)}
+function card(k,i){
+ const it=S[k][i],c=el('div','card rv'),ph=el('div','ph'),tx=el('div','tx'),t=el('div','t'),n=el('div','n');
+ c.style.transitionDelay=(i%4)*80+'ms';
+ if(okImg(it.img)){const im=new Image();im.src=it.img;im.alt='';ph.append(im)}else ph.innerHTML=ic(PH[k],64);
+ const cam=el('button','cam');cam.innerHTML=ic('camera',16)+'เปลี่ยนรูป';
+ cam.onclick=()=>pick(d=>{S[k][i].img=d;dirty=true;render();toast('เปลี่ยนรูปแล้ว กด บันทึก เพื่อยืนยัน')},480,.72);ph.append(cam);
+ t.textContent=it.t;n.textContent=it.n;ed(k,i,t,n);tx.append(t,n);c.append(ph,tx);rmb(k,i,c);return c;
+}
+function rule(i){
+ const it=S.rules[i],w=el(edit?'div':'details','rl rv'),h=el(edit?'div':'summary','sm'),t=el('span'),n=el('div','bd');
+ h.innerHTML=ic('book',18);t.textContent=it.t;n.textContent=it.n;h.append(t);
+ if(!edit){const v=el('span','cv');v.innerHTML=ic('chev',18);h.append(v)}
+ ed('rules',i,t,n);w.append(h,n);rmb('rules',i,w);return w;
+}
+function hist(i){
+ const it=S.history[i],w=el('div','ti rv'),t=el('div','t'),n=el('p');
+ n.style.margin='2px 0 0';t.textContent=it.t;n.textContent=it.n;ed('history',i,t,n);w.append(t,n);rmb('history',i,w);return w;
+}
+function renderNews(){
+ const g=$('#g-news');g.textContent='';
+ if(!NEWS.length){const p=el('p','mu');p.textContent='ยังไม่มีข่าวสาร';g.append(p)}
+ NEWS.forEach((x,i)=>{
+  const c=el('div','nw rv'),h=el('h3'),tm=el('time'),d=el('span'),b=el('p');
+  h.textContent=String(x.title||'');b.textContent=String(x.body||'');
+  d.textContent=new Date(+x.at||0).toLocaleString('th-TH',{dateStyle:'long',timeStyle:'short'});
+  tm.innerHTML=ic('cal',14);tm.append(d);c.style.transitionDelay=(i%4)*60+'ms';c.append(h,tm,b);
+  if(edit){const r=el('button','rm');r.innerHTML=ic('trash',16);r.onclick=()=>{if(confirm('ลบข่าวนี้?'))fdb.collection('news').doc(x.id).delete().catch(()=>toast('ลบไม่สำเร็จ'))};c.append(r)}
+  g.append(c);
+ });observe();
+}
+function renderGal(){
+ const g=$('#g-gallery');g.textContent='';
+ if(!GAL.length){const p=el('p','mu');p.textContent='ยังไม่มีรูปภาพ';g.append(p)}
+ GAL.forEach(x=>{
+  if(!okImg(x.data))return;
+  const c=el('div','gi rv'),im=new Image();im.src=x.data;im.alt='';im.loading='lazy';c.append(im);
+  c.onclick=()=>{const l=$('#lb');l.querySelector('img').src=x.data;l.hidden=false};
+  if(edit){const r=el('button','rm');r.innerHTML=ic('trash',16);r.onclick=e=>{e.stopPropagation();if(confirm('ลบรูปนี้?'))fdb.collection('gallery').doc(x.id).delete().catch(()=>toast('ลบไม่สำเร็จ'))};c.append(r)}
+  g.append(c);
+ });observe();
+}
+function render(){
+ document.body.classList.toggle('ed',edit&&admin);
+ KEYS.forEach(k=>{const g=$('#g-'+k);g.textContent='';S[k].forEach((_,i)=>g.append(k==='rules'?rule(i):k==='history'?hist(i):card(k,i)))});
+ renderNews();renderGal();
+}
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const k=b.dataset.add;S[k].push({...NEWI[k]});dirty=true;render()});
+$('#lb').onclick=e=>{e.currentTarget.hidden=true};
+$('#edBtn').onclick=()=>{if(!admin)return;edit=!edit;$('#edBtn').lastChild.textContent=edit?'ออกจากโหมดแก้ไข':'โหมดแก้ไข';render()};
+$('#svBtn').onclick=async()=>{
+ if(!admin)return;
+ try{await fdb.collection('site').doc('content').set({board:S.board,uniforms:S.uniforms,rules:S.rules,history:S.history});dirty=false;toast('บันทึกเรียบร้อย')}
+ catch(e){toast('บันทึกไม่สำเร็จ ตรวจสอบกฎ Firestore และอีเมลแอดมิน')}
+};
+$('#np').onclick=async()=>{
+ const t=$('#nt').value.trim(),b=$('#nb').value.trim();if(!t)return toast('กรอกหัวข้อข่าวก่อน');
+ try{await fdb.collection('news').add({title:t.slice(0,120),body:b.slice(0,2000),at:Date.now()});$('#nt').value=$('#nb').value='';toast('โพสต์ข่าวแล้ว')}catch(e){toast('โพสต์ไม่สำเร็จ')}
+};
+$('#gu').onclick=()=>pick(async d=>{await fdb.collection('gallery').add({data:d,at:Date.now()});toast('อัปโหลดรูปแล้ว')},1000,.72);
+
+function nm(){return member&&member.name||(user&&user.email)||''}
+function setAuth(){
+ const b=$('#authBtn');b.innerHTML=ic(user?'user':'login',16);
+ const s=el('span');s.textContent=user?nm():'เข้าสู่ระบบ';b.append(s);$('#ab').hidden=!admin;
+}
+const EM={'auth/email-already-in-use':'อีเมลนี้ถูกใช้สมัครแล้ว','auth/weak-password':'รหัสผ่านต้องยาวอย่างน้อย 6 ตัวอักษร','auth/invalid-email':'รูปแบบอีเมลไม่ถูกต้อง','auth/invalid-credential':'อีเมลหรือรหัสผ่านไม่ถูกต้อง','auth/user-not-found':'ไม่พบบัญชีนี้','auth/wrong-password':'รหัสผ่านไม่ถูกต้อง','auth/too-many-requests':'ลองบ่อยเกินไป รอสักครู่แล้วลองใหม่',name:'กรอกชื่อที่ใช้แสดงก่อน'};
+function authView(){
+ const b=$('#mb');b.textContent='';
+ document.querySelector('.tabs').style.display=user?'none':'flex';
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===tab));
+ const p=(t,c)=>{const e=el('p',c);e.textContent=t;b.append(e)};
+ if(!ready)return p('ยังไม่ได้เชื่อมระบบหลังบ้าน (Firebase) ตอนนี้ดูเนื้อหาได้อย่างเดียว ใส่ค่าตั้งค่าที่ส่วนบนของไฟล์ index.html','mu');
+ if(user){
+  p('ยินดีต้อนรับ '+nm());p('สถานะ: '+(admin?'แอดมิน':'สมาชิก'),'mu');
+  if(admin){const l=el('p','mu');b.append(l);fdb.collection('members').get().then(q=>{l.textContent='สมาชิกทั้งหมด '+q.size+' คน'}).catch(()=>{})}
+  const o=el('button','btn');o.innerHTML=ic('logout',16)+'ออกจากระบบ';o.onclick=()=>{au.signOut();$('#md').hidden=true};return b.append(o);
+ }
+ const ni=el('input'),em=el('input'),pw=el('input'),er=el('div','err'),sb=el('button','btn');
+ ni.placeholder='ชื่อที่ใช้แสดง';ni.maxLength=40;em.type='email';em.placeholder='อีเมล';pw.type='password';pw.placeholder='รหัสผ่าน (อย่างน้อย 6 ตัว)';
+ sb.textContent=tab==='up'?'สมัครสมาชิก':'เข้าสู่ระบบ';
+ sb.onclick=async()=>{
+  er.textContent='';
+  try{
+   if(tab==='up'){
+    const n=ni.value.trim();if(!n)throw{code:'name'};
+    const c=await au.createUserWithEmailAndPassword(em.value.trim(),pw.value);
+    await fdb.collection('members').doc(c.user.uid).set({name:n,email:c.user.email,at:Date.now()});member={name:n};
+   }else await au.signInWithEmailAndPassword(em.value.trim(),pw.value);
+   setAuth();$('#md').hidden=true;toast('สำเร็จ');
+  }catch(x){er.textContent=EM[x.code]||'ไม่สำเร็จ ลองใหม่อีกครั้ง'}
+ };
+ if(tab==='up')b.append(ni);b.append(em,pw,er,sb);
+}
+$('#authBtn').onclick=()=>{$('#md').hidden=false;authView()};
+$('#mx').onclick=()=>{$('#md').hidden=true};
+$('#md').onclick=e=>{if(e.target.id==='md')e.target.hidden=true};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;authView()});
+addEventListener('scroll',()=>{const h=document.documentElement;$('#pg').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%'},{passive:true});
+
+render();setAuth();
+if(ready){
+ au.onAuthStateChanged(async u=>{
+  user=u;member=null;admin=!!u&&!!ADMIN_EMAIL&&u.email.toLowerCase()===ADMIN_EMAIL.toLowerCase();
+  if(u){try{const m=await fdb.collection('members').doc(u.uid).get();if(m.exists)member=m.data()}catch(e){}}
+  if(!admin)edit=false;setAuth();render();
+ });
+ fdb.collection('site').doc('content').onSnapshot(s=>{
+  if(!s.exists||edit)return;const d=s.data();
+  KEYS.forEach(k=>{if(Array.isArray(d[k]))S[k]=d[k].map(x=>({t:String(x.t||''),n:String(x.n||''),img:okImg(x.img)?x.img:''}))});render();
+ },()=>{});
+ fdb.collection('news').orderBy('at','desc').limit(30).onSnapshot(q=>{NEWS=q.docs.map(d=>({id:d.id,...d.data()}));renderNews()},()=>{});
+ fdb.collection('gallery').orderBy('at','desc').limit(60).onSnapshot(q=>{GAL=q.docs.map(d=>({id:d.id,...d.data()}));renderGal()},()=>{});
+}
+</script>
+</body>
+</html>
